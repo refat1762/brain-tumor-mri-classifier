@@ -1,0 +1,6 @@
+{
+  "variant": "cnn_global_q",
+  "heads": 8,
+  "act": "gelu",
+  "proj_act": true
+}
